@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    grid-template-rows: 100px auto 150px;
+    width: 100%;
+}
+
+header, footer {
+    background-color: #c7efe6;
+}
+
+header {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding-left: 100px;
+}
+
+header a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+#header-title {
+    margin-left: 20px;
+}
+
+main {
+    display: flex;
+    align-items: center;
+}
+
+#book-details {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+#book-details a {
+    text-decoration: none;
+}
+
+#first-sect {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+#book-datas {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+#book-cover {
+    width: 190px;
+    height: 280px;
+}
+
+#book-cover img {
+    width: 100%;
+    height: 100%;
+}
+
+#review form {
+    margin-top: 20px;
+    background-color: rgb(225, 220, 197);
+    width: 100%;
+    height: 400px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+form input[type="textarea"] {
+    width: 100%;
+    height: 100%;
+}
+
+form input[type="submit"] {
+    width: 100px;
+    margin-top: 20px;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}

@@ -1,0 +1,28 @@
+<%- include("partials/header.ejs") %>
+<div id="form-section">
+    <form action="/add-book" method="post">
+        <input type="text" value="" placeholder="ISBN szám" name="isbn">
+        <input type="text" value="" placeholder="Cím" name="title">
+        <input type="text" value="" placeholder="Szerző" name="author">
+        <input type="text" value="" placeholder="Kiadás éve" name="year">
+        <input type="text" value="" placeholder="Oldalszám" name="pages">
+        <input type="submit" value="Keresés és hozzáadás">
+    </form>
+</div>
+
+<div id="book-store">
+	<% books.forEach(book => { %>
+		<div class="book">
+		<h3><%= book.title %></h3>
+		<p><%= book.author %> (<%= book.year %>)</p>
+		<a href="/details/<%= book.id %>">
+			<img src="<%= book.cover_url %>" alt="Book cover">
+		</a>
+		<% if (book.pages) { %> 
+			<p><%= book.pages %> oldal</p>
+		<% } %>
+		</div>
+	<% }) %>
+</div>
+
+<%- include("partials/footer.ejs") %>

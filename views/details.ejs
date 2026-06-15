@@ -1,0 +1,24 @@
+<%- include("partials/header.ejs") %>
+<div id="book-details">
+    <div id="first-sect">
+        <div id="book-datas">
+            <div id="book-cover">
+                <img src="<%= book.cover_url %>" alt="Book cover">
+            </div>
+            <h1><%= book.title %></h1>
+            <p><strong>Szerző:</strong> <%= book.author %></p>
+            <p><strong>Kiadás éve:</strong> <%= book.year %></p>
+            <p><strong>Oldalszám:</strong> <%= book.pages %></p>
+        </div>
+        <a href="/">Vissza a Főoldalra</a>
+    </div>
+
+    <div id="review">
+        <p><strong>Review:</strong> <%= book.review || "Még nincs review" %></p>
+        <form action="">
+            <input type="textarea">
+            <input type="submit">
+        </form>
+    </div>
+</div>
+<%- include("partials/footer.ejs") %>

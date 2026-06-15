@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zita's Library</title>
+    <% if (locals.page === "index"){ %>
+        <link rel="stylesheet" href="/style/main.css">
+    <% } else if (locals.page === "details") { %>
+        <link rel="stylesheet" href="/style/details.css">
+    <% } %>
+</head>
+<body>
+    <header>
+        <a href="/">
+            <div>
+                <img src="/images/school.png" alt="">
+            </div>
+        </a>
+        <a href="/">
+            <div id="header-title">
+                <h1>Zita's Library</h1>
+            </div>
+        </a>
+    </header>
+    <main>
